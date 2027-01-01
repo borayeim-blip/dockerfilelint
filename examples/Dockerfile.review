@@ -1,0 +1,7 @@
+# Synthetic demonstration only: this file is never built by the tool.
+FROM alpine:latest AS build
+ARG DEMO_API_TOKEN
+RUN echo synthetic
+FROM scratch
+COPY --from=build /placeholder /placeholder
+USER root
