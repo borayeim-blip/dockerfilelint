@@ -1,0 +1,3 @@
+# Synthetic digest shape, NOT a verified or downloadable image.
+FROM example.invalid/image@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+USER 10001:10001
